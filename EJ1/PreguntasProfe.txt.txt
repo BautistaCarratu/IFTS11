@@ -1,0 +1,8 @@
+Hola profe, hice este txt por si puede hacerme alguna devolución sobre ciertas dudas:
+
+No logré comprender muy bien como las clases autobus y barco heredan los atributos (ej: modelo, marca, etc). Más que nada para poder ingresarles datos. 
+PD: Los métodos si me quedaron claros
+
+Después tuve ciertas dudas sobre el método constructor (cuándo y como usarlo) y creo que en el ejercicio del ingreso de 5 personas no se si realmente le di un uso correcto.
+
+Saludos.
