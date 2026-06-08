@@ -8,7 +8,7 @@
             animales[0] = new Perro("Fatiga");
             animales[1] = new Gato("Silvestre");
             animales[2] = new Vaca("Salas");
-
+            //v2
             foreach (Animal x in animales)
             {
                 x.HacerRuido();
